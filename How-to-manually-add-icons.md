@@ -28,10 +28,13 @@ This [icon request](https://github.com/glasklart/hd/issues/1885) will be used as
 
 ---
 
-**Step 6:** On your iDevice, open WinterBoard, deselect and re-select `Glasklart Icons`, and respring. 
+**Step 6:** On your iDevice, open WinterBoard, deselect and re-select `Glasklart Icons`, and respring.   
 
+---
 
 You should now have the icon successfully added, if not you can troubleshoot the problem by making sure you've named things appropriately. If that doesn't work, you may want to post on comment on the icon request. Others can help you fix the problem and we will be able to get the icon properly added to the theme.
+
+---
 
 **Note:** You can also use [iFile](http://cydia.saurik.com/package/eu.heinelt.ifile) (from Cydia) to accomplish this.
 
