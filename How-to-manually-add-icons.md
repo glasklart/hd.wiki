@@ -34,3 +34,5 @@ This [icon request](https://github.com/glasklart/hd/issues/1885) will be used as
 
 **Note:** You can also use [iFile](http://cydia.saurik.com/package/eu.heinelt.ifile) (from Cydia) to accomplish this.
 
+
+                                                       Created By @MagnaMike
