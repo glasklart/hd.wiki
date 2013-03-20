@@ -20,11 +20,11 @@ This [icon request](https://github.com/glasklart/hd/issues/1885) will be used as
 
 -
 
-**Step 4:** Using a filesystem browser like [iFunBox](http://www.i-funbox.com/) or [DiskAid](http://www.digidna.net/diskaid), navigate to `var/stash/Themes.xxxxxx/Glasklart Icons.theme/Bundles/`
+**Step 4:** Using a filesystem browser like [iFunBox](http://www.i-funbox.com/) or [DiskAid](http://www.digidna.net/diskaid) or through SSH, navigate to `/Library/Themes/Glasklart Icons.theme/Bundes/`
 
 -
 
-**Step 5:** Add the folder you created into this location (`var/stash/Themes.xxxxxx/Glasklart Icons.theme/Bundles/`).
+**Step 5:** Add the folder you created into this location (`/Library/Themes/Glasklart Icons.theme/Bundes/`).
 
 -
 
@@ -36,7 +36,7 @@ You should now have the icon successfully added, if not you can troubleshoot the
 
 ---
 
-**Note:** You can also use [iFile](http://cydia.saurik.com/package/eu.heinelt.ifile) (from Cydia) to accomplish this.
+**Note:** You can also use [iFile](http://cydia.saurik.com/package/eu.heinelt.ifile) (from Cydia) to accomplish this if you know your way around the filesystem.
 
 
                                                        Created By @MagnaMike
