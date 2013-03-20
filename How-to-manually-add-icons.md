@@ -20,7 +20,7 @@ This [icon request](https://github.com/glasklart/hd/issues/1885) will be used as
 
 -
 
-**Step 4:** Using a filesystem browser like [iFunBox](http://www.i-funbox.com/) or [DiskAid](http://www.digidna.net/diskaid) or through SSH, navigate to `/Library/Themes/Glasklart Icons.theme/Bundes/`
+**Step 4:** Using a filesystem browser like [iFunBox](http://www.i-funbox.com/) or [DiskAid](http://www.digidna.net/diskaid) or via SSH, navigate to `/Library/Themes/Glasklart Icons.theme/Bundes/`
 
 -
 
