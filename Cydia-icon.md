@@ -4,7 +4,8 @@ Cydia icon requests:
 If you make an issue for a Cydia app, you need to add this information!
 
     **App Name:**
-    **Bundle ID:** 
+    **Bundle ID:**  
+    **iTunes ID:** none (Cydia app)   
     **iPhone Icon Name:** ### THIS IS FOR GLASKLART MAINTAINERS DO NOT CHANGE THIS LINE ###
     **Icon Names:** ### PLEASE FILL THIS OUT ###
     **Original Artwork:**
