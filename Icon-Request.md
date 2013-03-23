@@ -123,7 +123,7 @@ to this:
 
     Icon Names: Icon.png | Icon@2x.png | Icon-72.png | Icon-Small.png | Icon-Small@2x.png
 
-[What do I do if `IconFiles` is 'Unknown'?](#troubleshooting-finding-unknown-png-icon-names)
+[What do I do if `IconFiles` is 'Unknown'?](https://github.com/glasklart/hd/wiki/Icon-Request#troubleshooting-finding-unknown-png-icon-names)
 
 #### You're Done! ####
 
