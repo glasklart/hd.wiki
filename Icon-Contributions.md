@@ -1,0 +1,65 @@
+Glasklart is a community effort, we can only continue being this successful with
+your help!
+
+Whether you are responding to an icon request made by someone else or submitting,
+one for yourself, icon fulfillments require two pieces of information:
+
+* The icon itself which [follows our guidelines](#guidelines) that is [attached to the request](#attaching-icons)
+* A [preview of the icon](#previewing-icons)
+
+__Only one icon should be attached per issue thread__ This helps us keep things
+nice and organized.  If you submit more than one per thread, we'll still accept
+them, but _please_ don't.  We're trying to keep things efficient now as well as
+in the future.
+
+Guidelines
+---------------------------------------------------------------------
+
+In order to create a Glasklart icon you will need Photoshop as well as the template
+[here](http://glasklarthd.dreamnet.at/download/glasklarthd-template.zip).
+
+Follow [this guide](http://glasklarthd.dreamnet.at/how-to-make-an-icon) to get you
+started down the road to creating your very first Glasklart icon.
+
+Attaching Icons
+---------------------------------------------------------------------
+Attach the icon to the issue by dragging and dropping the icon
+file directly into the issue.
+
+Alternatively you can click the 'choose an image' link and select it from your
+hard drive.
+
+![](https://f.cloud.github.com/assets/21/678/248aac6a-40a2-11e2-9a76-fd59ded28bbe.gif)
+
+Look at the comment on [this issue](https://github.com/glasklart/hd/issues/917)
+for a proper example of a well done icon fulfillment.
+
+Previewing Icons
+---------------------------------------------------------------------
+_**DO NOT USE THE `preview` LAYER PROVIDED IN THE PSD!** That is provided
+for **your** benefit when creating the icon. It should **not** be used for
+the preview inside the issue._
+
+In order for the team to determine if your icon is up to snuff, we need
+to see it as it would be if it was being used in the Glasklart theme.
+
+After attaching your contribution in the step above, you will see a URL
+that looks similar to:
+
+    https://f.cloud.github.com/assets/2156037/164687/960c3096-78d5-11e2-9c05-8ed4c5c4dbbf.png
+
+In order to create a preview for that file, you'll need to add the following
+line to your comment:
+
+    ![](http://preview.dreamnet.at/?image=https://f.cloud.github.com/assets/2156037/164687/960c3096-78d5-11e2-9c05-8ed4c5c4dbbf.png)
+
+Notice the first part will not change for any preview you create:
+
+    ![](http://preview.dreamnet.at/?image=
+    
+The part after the equal sign is the URL that was created when you attached your
+contribution.
+
+If you do it correctly you will see something like this:
+
+![Preview](http://preview.dreamnet.at/?image=https://raw.github.com/glasklart/hd/3c4aaa828ac3df12618ced3ba1485fc1296aa0b3/Glasklart%20Icons/Bundles/com.apple.Maps/Icon-57@2x.png)
