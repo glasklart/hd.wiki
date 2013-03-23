@@ -83,7 +83,7 @@ Open AppInfo and choose the app you're requesting an icon for.  Example:
 Locate the line that says `Item ID`.  That is the iTunes ID and it will be used in the
 next step.
 
-[What do I do if the Item ID is blank?](#troubleshooting-finding-blank-itunes-ids)
+[What do I do if the Item ID is blank?](https://github.com/glasklart/hd/wiki/Icon-Request#troubleshooting-finding-blank-itunes-ids)
 
 #### Step 2 of 3: Create a Well-Formed Request ####
 
