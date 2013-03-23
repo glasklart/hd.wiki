@@ -4,8 +4,8 @@ your help!
 Whether you are responding to an icon request made by someone else or submitting,
 one for yourself, icon fulfillments require two pieces of information:
 
-* The icon itself which [follows our guidelines](#guidelines) that is [attached to the request](#attaching-icons)
-* A [preview of the icon](#previewing-icons)
+* The icon itself which [follows our guidelines](https://github.com/glasklart/hd/wiki/Icon-Contributions#guidelines) that is [attached to the request](https://github.com/glasklart/hd/wiki/Icon-Contributions#attaching-icons)
+* A [preview of the icon](https://github.com/glasklart/hd/wiki/Icon-Contributions#previewing-icons)
 
 __Only one icon should be attached per issue thread__ This helps us keep things
 nice and organized.  If you submit more than one per thread, we'll still accept
@@ -31,7 +31,7 @@ hard drive.
 
 ![](https://f.cloud.github.com/assets/21/678/248aac6a-40a2-11e2-9a76-fd59ded28bbe.gif)
 
-Look at the comment on [this issue](https://github.com/glasklart/hd/issues/917)
+Look at the comment on [this issue](https://github.com/glasklart/hd/issues/1676)
 for a proper example of a well done icon fulfillment.
 
 Previewing Icons
