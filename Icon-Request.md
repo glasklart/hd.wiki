@@ -1,3 +1,39 @@
+## Verify Icon Hasn't Already Been Submitted ##
+
+Before _all_ icon requests, do the following:
+
+### Step 1: Check For Existing Issues ###
+
+Search the project's [issue tracker](https://github.com/glasklart/hd/issues)
+for the app's name.
+
+If it exists, add a comment describing what you think the problem is _to the
+existing issue._ If the issue is currently closed, don't worry; if necessary,
+we'll reopen it.
+
+### Step 2: Check For Existing Icons ###
+
+If `Check For Existing Issues` doesn't find anything, press `t` right now
+to open Github's file finder. Type in the name of an app to see if it
+exists.
+
+If it does, fill out a [New Icon Request](#new-icon-request) and once
+you're done with that, add a **separate** comment to the issue you just created
+letting us know that you think there's a problem with the current icon.
+
+If you have any additional information, such as how to fix the issue, we
+would be grateful if you'd supply that.
+
+### Step 3: Fill Out A 'New Icon Request' ###
+
+If you still can't find the item, you are now able to fill out a typical
+[New Icon Request](#new-icon-request). Only 1 icon request per issue.
+__Issues with multiple icon requests will be closed.__
+
+
+New Icon Request
+-
+
 While we've tried to make this as simple a process as possible, tracking
 down all the information needed for an icon request is not for the faint of
 heart.  Please read _everything_ below before continuing.
