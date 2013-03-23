@@ -64,6 +64,8 @@ If you do it correctly you will see something like this:
 
 ![Preview](http://preview.dreamnet.at/?image=https://raw.github.com/glasklart/hd/3c4aaa828ac3df12618ced3ba1485fc1296aa0b3/Glasklart%20Icons/Bundles/com.apple.Maps/Icon-57@2x.png)
 
+Fulfilling Your Own Icon Requests
+---------------------------------------------------------------------
 
 If you are submitting an icon without a prior request, you should follow the steps of an [Icon Request](https://github.com/glasklart/hd/wiki/Icon-Request).
 
