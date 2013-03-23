@@ -17,7 +17,7 @@ If `Check For Existing Issues` doesn't find anything, press `t` right now
 to open Github's file finder. Type in the name of an app to see if it
 exists.
 
-If it does, fill out a [New Icon Request](#new-icon-request) and once
+If it does, fill out a [New Icon Request](https://github.com/glasklart/hd/wiki/Icon-Request#new-icon-request) and once
 you're done with that, add a **separate** comment to the issue you just created
 letting us know that you think there's a problem with the current icon.
 
@@ -27,7 +27,7 @@ would be grateful if you'd supply that.
 ### Step 3: Fill Out A 'New Icon Request' ###
 
 If you still can't find the item, you are now able to fill out a typical
-[New Icon Request](#new-icon-request). Only 1 icon request per issue.
+[New Icon Request](https://github.com/glasklart/hd/wiki/Icon-Request#new-icon-request). Only 1 icon request per issue.
 __Issues with multiple icon requests will be closed.__
 
 
@@ -53,7 +53,7 @@ Do not enter anything like the following:
   * `URGENT!! YOU MUST DO THIS FOR ME OR I'LL DIE OF DYSENTERY!`
 
 **How do I find the exact name of my application?** Use the `Name` value
-from [Step 2](#step-2-of-3-create-a-well-formed-request)
+from [Step 2](https://github.com/glasklart/hd/wiki/Icon-Request#step-2-of-3-create-a-well-formed-request)
 
 ### Tracking Down Needed Information ###
 
