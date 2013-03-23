@@ -28,7 +28,7 @@ If you still can't find the item, you are now able to fill out a typical
 [New Icon Request](https://github.com/glasklart/hd/wiki/Icon-Request#new-icon-request). Only 1 icon request per issue.
 __Issues with multiple icon requests will be closed.__
 
-Please note: There is a **10** icon limit per **week**.
+Please note: You may only submit **10** icon requests per **week**.
 
 
 New Icon Request
