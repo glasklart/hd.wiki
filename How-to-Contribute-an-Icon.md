@@ -4,8 +4,8 @@ your help!
 Whether you are responding to an icon request made by someone else or submitting,
 one for yourself, icon fulfillments require two pieces of information:
 
-* The icon itself which [follows our guidelines](https://github.com/glasklart/hd/wiki/Icon-Contributions#guidelines) that is [attached to the request](https://github.com/glasklart/hd/wiki/Icon-Contributions#attaching-icons)
-* A [preview of the icon](https://github.com/glasklart/hd/wiki/Icon-Contributions#previewing-icons)
+* The icon itself which [follows our guidelines](#guidelines) that is [attached to the request](#attaching-icons)
+* A [preview of the icon](#previewing-icons)
 
 __Important:__ if you wish to receive credit for your icon and be listed on the [contributors](https://github.com/glasklart/hd/wiki/Contributors) page you *must* have a public email address attatched to your Github profile.   
 
@@ -71,7 +71,7 @@ Fulfilling Your Own Icon Requests
 
 If you are submitting an icon without a prior request, you should follow the steps of an [Icon Request](https://github.com/glasklart/hd/wiki/Icon-Request).
 
-Then [go to Wiki page on Icon Contributions](https://github.com/glasklart/hd/wiki/Icon-Contributions) and follow
+Then [go to Wiki page on Icon Contributions](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request) and follow
 all of those steps.
 
 Resources
