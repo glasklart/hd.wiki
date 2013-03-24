@@ -6,6 +6,7 @@ one for yourself, icon fulfillments require two pieces of information:
 
 * The icon itself which [follows our guidelines](https://github.com/glasklart/hd/wiki/Icon-Contributions#guidelines) that is [attached to the request](https://github.com/glasklart/hd/wiki/Icon-Contributions#attaching-icons)
 * A [preview of the icon](https://github.com/glasklart/hd/wiki/Icon-Contributions#previewing-icons)
+* A public email address attatched to your Github profile, if you wish to receive credit for your icon and be listed on the [contributors](https://github.com/glasklart/hd/wiki/Contributors) page
 
 __Only one icon should be attached per issue thread__ This helps us keep things
 nice and organized.  If you submit more than one per thread, we'll still accept
