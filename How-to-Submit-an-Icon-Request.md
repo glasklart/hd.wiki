@@ -1,4 +1,5 @@
-## Verify Icon Hasn't Already Been Submitted ##
+Verify Icon Hasn't Already Been Submitted
+---------------------------------------------------------------------
 
 Before _all_ icon requests, do the following:
 
@@ -17,7 +18,7 @@ we'll reopen it.
 If `Check For Existing Issues` doesn't find anything, use Github's [file finder](https://github.com/glasklart/hd/find/master), Type in the name of an app to see if it
 exists.
 
-If the icon exists, but you think there's a problem with the current icon, fill out a [New Icon Request](https://github.com/glasklart/hd/wiki/Icon-Request#new-icon-request), add a **separate** comment to the issue you just created letting us know what you think the problem is.
+If the icon exists, but you think there's a problem with the current icon, fill out a [New Icon Request](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#new-icon-request), add a **separate** comment to the issue you just created letting us know what you think the problem is.
 
 If you have any additional information, such as how to fix the issue, we
 would be grateful if you'd supply that.
@@ -25,14 +26,14 @@ would be grateful if you'd supply that.
 ### Step 3: Fill Out A 'New Icon Request' ###
 
 If you still can't find the item, you are now able to fill out a typical
-[New Icon Request](https://github.com/glasklart/hd/wiki/Icon-Request#new-icon-request). Only 1 icon request per issue.
+[New Icon Request](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#new-icon-request). Only 1 icon request per issue.
 __Issues with multiple icon requests will be closed.__
 
 Please note: You may only submit **10** icon requests per **week**.
 
 
 New Icon Request
--
+---------------------------------------------------------------------
 
 While we've tried to make this as simple a process as possible, tracking
 down all the information needed for an icon request is not for the faint of
@@ -53,7 +54,7 @@ Do not enter anything like the following:
   * `URGENT!! YOU MUST DO THIS FOR ME OR I'LL DIE OF DYSENTERY!`
 
 **How do I find the exact name of my application?** Use the `Name` value
-from [Step 2](https://github.com/glasklart/hd/wiki/Icon-Request#step-2-of-3-create-a-well-formed-request)
+from [Step 2](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#step-2-of-3-create-a-well-formed-request)
 
 ### Tracking Down Needed Information ###
 
@@ -83,7 +84,7 @@ Open AppInfo and choose the app you're requesting an icon for.  Example:
 Locate the line that says `Item ID`.  That is the iTunes ID and it will be used in the
 next step.
 
-[What do I do if the Item ID is blank?](https://github.com/glasklart/hd/wiki/Icon-Request#troubleshooting-finding-blank-itunes-ids)
+[What do I do if the Item ID is blank?](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#troubleshooting-finding-blank-itunes-ids)
 
 #### Step 2 of 3: Create a Well-Formed Request ####
 
@@ -123,7 +124,7 @@ to this:
 
     Icon Names: Icon.png | Icon@2x.png | Icon-72.png | Icon-Small.png | Icon-Small@2x.png
 
-[What do I do if `IconFiles` is 'Unknown'?](https://github.com/glasklart/hd/wiki/Icon-Request#troubleshooting-finding-unknown-png-icon-names)
+[What do I do if `IconFiles` is 'Unknown'?](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#troubleshooting-finding-unknown-png-icon-names)
 
 #### You're Done! ####
 
