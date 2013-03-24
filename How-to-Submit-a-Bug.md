@@ -1,7 +1,7 @@
 Sometimes app makers change the icon names that they use and doing so breaks Glasklart.
 Sometimes Apple changes the names of images they use within iOS and doing so breaks Glasklart.
 If you find a problem like this or anything else, first [verify that an issue doesn't already
-exist for your app](https://github.com/glasklart/hd/wiki/Icon-Request#verify-icon-hasnt-already-been-submitted). If it does, let us know what
+exist for your app](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#verify-icon-hasnt-already-been-submitted). If it does, let us know what
 has changed there.
 
 If you cannot find an existing issue, _please open one_.  It's really easy!  Just
