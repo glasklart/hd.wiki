@@ -73,3 +73,7 @@ If you are submitting an icon without a prior request, you should follow the ste
 
 Then [go to Wiki page on Icon Contributions](https://github.com/glasklart/hd/wiki/Icon-Contributions) and follow
 all of those steps.
+
+Resources
+---------------------------------------------------------------------
+You can find resources and tutorials to help you create your own icons [here](https://github.com/glasklart/hd/wiki/Icon-Creation-Resources)
