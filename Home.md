@@ -1,1 +1,1 @@
-![Header](https://f.cloud.github.com/assets/2236254/278834/faee8538-90f7-11e2-9e05-0f219e5817a9.png)
+![Glasklart Logo](https://secure.gravatar.com/avatar/55f5957eaa80d310208770c0547f680b?s=420&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-org-420.png)
