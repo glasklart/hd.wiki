@@ -71,7 +71,7 @@ Fulfilling Your Own Icon Requests
 
 If you are submitting an icon without a prior request, you should follow the steps of an [Icon Request](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request).
 
-Then [come back here](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request) and follow
+Then [come back here](https://github.com/glasklart/hd/wiki/How-to-Contribute-an-Icon) and follow
 all of these steps.
 
 Resources
