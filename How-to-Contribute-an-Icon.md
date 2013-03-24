@@ -69,10 +69,10 @@ If you do it correctly you will see something like this:
 Fulfilling Your Own Icon Requests
 ---------------------------------------------------------------------
 
-If you are submitting an icon without a prior request, you should follow the steps of an [Icon Request](https://github.com/glasklart/hd/wiki/Icon-Request).
+If you are submitting an icon without a prior request, you should follow the steps of an [Icon Request](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request).
 
-Then [go to Wiki page on Icon Contributions](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request) and follow
-all of those steps.
+Then [come back here](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request) and follow
+all of these steps.
 
 Resources
 ---------------------------------------------------------------------
