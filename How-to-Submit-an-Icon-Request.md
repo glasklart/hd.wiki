@@ -29,7 +29,7 @@ If you still can't find the item, you are now able to fill out a typical
 [New Icon Request](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#new-icon-request). Only 1 icon request per issue.
 __Issues with multiple icon requests will be closed.__
 
-Please note: You may only submit **10** icon requests per **week**.
+![10 Icon Requests](https://f.cloud.github.com/assets/2236254/320525/d421c416-9948-11e2-8f3d-74cf3914d73a.png)
 
 
 New Icon Request
