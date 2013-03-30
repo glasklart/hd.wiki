@@ -12,3 +12,21 @@ customization.
 
 Either download from Cydia (search for 'Glasklart'), or [click
 here](https://github.com/glasklart/hd/tarball/master).
+
+
+##Requests, Fulfillments, and Bugs##
+[How to Submit an Icon Request](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request)
+
+[How to Request a Cydia Icon](https://github.com/glasklart/hd/wiki/How-to-Request-a-Cydia-Icon)
+
+[How to Contribute an Icon](https://github.com/glasklart/hd/wiki/How-to-Contribute-an-Icon)
+
+[How to submit a bug](https://github.com/glasklart/hd/wiki/How-to-Submit-a-Bug)
+
+##Guides##
+[How to manually add icons](https://github.com/glasklart/hd/wiki/How-to-manually-add-icons)
+
+[How to center an icon](https://github.com/glasklart/hd/wiki/Center-an-icon)
+
+##Resources##
+[Icon Creation Resources](https://github.com/glasklart/hd/wiki/Icon-Creation-Resources)
