@@ -149,6 +149,21 @@ When Property List Viewer opens, scroll down until you find an entry called
 `CFBundleIconFile`. The value on the righthand side is what you will enter for
 the `PNG Icon Name` when creating your icon request.
 
+#### Troubleshooting: Finding PNG Icon Names "by Hand" ####
+
+If AppInfo shows no icon names and there is also no useful entry in the `Info.plist` you can try to find the icon names by hand.
+
+To do this, open AppInfo, tap on the app you want to request, scroll top the bottom and tap on 'Open in iFile'.
+
+Once iFile opens, in the list of files should be a folder with the name of
+your app (in the above example it would be `RunKeeper.app`). Tap on that folder.
+
+
+Now you get a (maybe) hughe list of files and folders witch you have to serch for icon files. Common Icon names are: `Icon@2x.png`, `Icon@2x.png`, `114.png`, `114x114.png`, `Icon-114.png`, `Icon.png`(for older apps), `Icon-57x57@2x.png`, `App-Icon_57x57@2x.png`, `IconiPhone4.png`, ... and so on ...
+
+
+Please list all file names you have found in you icon request.
+
 #### Troubleshooting: Finding Blank iTunes IDs ####
 
 The only reason we've found for AppInfo to have a blank `ItemID` field, is
