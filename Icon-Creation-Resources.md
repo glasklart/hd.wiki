@@ -3,7 +3,7 @@ Templates
 
 ### Glasklart Icon Template ###
 
-[Download the Icon Template](http://glasklarthd.dreamnet.at/download/glasklarthd-template.zip)
+[Download the Icon Template (Version 2.2).](http://glasklarthd.dreamnet.at/download/glasklarthd-template.zip)
 
 Please, please, read the README included with the template for information on how
 to set up your device for theming and how to use Bundles.
