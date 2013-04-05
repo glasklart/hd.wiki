@@ -88,11 +88,11 @@ next step.
 
 #### Step 2 of 3: Create a Well-Formed Request ####
 
-<img src="http://dl.dropbox.com/u/1132018/itunes-artwork-crawler-step-1.png" width="200" align="right" />
+<img src="https://f.cloud.github.com/assets/2068130/344942/686a04c8-9e10-11e2-8b1f-d2b91048170c.png" width="310" align="right" />
 
 1. Open [this page](http://getart.dreamnet.at) in a new tab.
 2. Enter the iTunes ID you acquired from Step 1 in the field provided.
-3. Press "Crawl data!"
+3. Press "Grab data!"
 
 Assuming the iTunes ID is valid, you'll see a page with a text field and a (hopefully)
 giant image of the artwork.
