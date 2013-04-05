@@ -88,16 +88,15 @@ next step.
 
 #### Step 2 of 3: Create a Well-Formed Request ####
 
-<img src="https://f.cloud.github.com/assets/2068130/344942/686a04c8-9e10-11e2-8b1f-d2b91048170c.png" width="310" align="right" />
+<img src="https://f.cloud.github.com/assets/2068130/344942/686a04c8-9e10-11e2-8b1f-d2b91048170c.png" width="320" align="right" />
 
 1. Open [this page](http://getart.dreamnet.at) in a new tab.
 2. Enter the iTunes ID you acquired from Step 1 in the field provided.
 3. Press "Grab data!"
 
-Assuming the iTunes ID is valid, you'll see a page with a text field and a (hopefully)
-giant image of the artwork.
+Assuming the iTunes ID is valid, you'll see a page with a text field and (hopfully) a big image of the artwork. No worries if the image looks like the link is broken - sometimes iTunes provides only a .tif-image wich can't be shown by all browsers.
 
-Copy the entire contents of the text area and paste it into the issue you've opened.
+Copy the entire contents of the text area - *as it is* - and paste it into the issue you've opened.
 
 **It is VERY important that you paste it _at the very top_ of the icon request.**
 
