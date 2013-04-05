@@ -7,12 +7,14 @@ one for yourself, icon fulfillments require two pieces of information:
 * The icon itself which [follows our guidelines](https://github.com/glasklart/hd/wiki/How-to-Contribute-an-Icon#guidelines) that is [attached to the request](https://github.com/glasklart/hd/wiki/How-to-Contribute-an-Icon#attaching-icons)
 * A [preview of the icon](https://github.com/glasklart/hd/wiki/How-to-Contribute-an-Icon#previewing-icons)
 
-__Important:__ if you wish to receive credit for your icon and be listed on the [contributors](https://github.com/glasklart/hd/wiki/Contributors) page you *must* have a public email address attatched to your Github profile.   
+**If you wish to receive credit for your icon** and be listed on the [contributors](https://github.com/glasklart/hd/wiki/Contributors) page you *must* have a public email address attatched to your Github profile.   
 
-__Only one icon should be attached per issue thread__ This helps us keep things
+**Only one icon should be attached per issue thread** This helps us keep things
 nice and organized.  If you submit more than one per thread, we'll still accept
 them, but _please_ don't.  We're trying to keep things efficient now as well as
 in the future.
+
+**Do not fulfill icon requests unless they are marked as valid** this ensures we have all of the information we need before you waste your time contributing an icon that may never be included.
 
 Guidelines
 ---------------------------------------------------------------------
