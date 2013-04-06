@@ -94,15 +94,18 @@ next step.
 2. Enter the iTunes ID you acquired from Step 1 in the field provided.
 3. Press "Grab data!"
 
-Assuming the iTunes ID is valid, you'll see a page with a text field and (hopfully) a big image of the artwork. No worries if the image looks like the link is broken - sometimes iTunes provides only a .tif-image witch can't be shown by all browsers.
+Assuming the iTunes ID is valid, you'll see a page with a text field and (hopefully) a big image of the artwork. If the image looks like the link is broken, no worries, sometimes iTunes provides only a .tif-image which can't be shown by all browsers.
 
-Copy the entire contents of the text area - *as it is* - and paste it into the issue you've opened.
+Copy the entire contents of the text area *as it is* and paste it into the issue you've opened.
 
 **It is VERY important that you paste it _at the very top_ of the icon request.**
 
-Once you've done that, there will be two lines that will not be filled out yet.
+Once you've done that, there will be three lines that will not be filled out yet.
 
     iPhone Icon Name: ### THIS IS FOR GLASKLART MAINTAINERS DO NOT CHANGE THIS LINE ###
+
+    Accepted Artwork:
+    ### THIS IS FOR GLASKLART MAINTAINERS DO NOT MODIFY THIS LINE OR WRITE BELOW IT. CONTRIBUTIONS AND COMMENTS SHOULD BE IN A SEPARATE COMMENT. ###
 
 and
 
@@ -158,7 +161,7 @@ To do this, open AppInfo, tap on the app you want to request, scroll to the bott
 Once iFile opens, in the list of files should be a folder with the name of
 your app (in the above example it would be `RunKeeper.app`). Tap on that folder.
 
-Now you get a (maybe) hughe list of files and folders witch you have to search for icon files. Common Icon names are: `Icon@2x.png`, `Icon@2x.png`, `114.png`, `114x114.png`, `Icon-114.png`, `Icon.png`(for older apps), `Icon-57x57@2x.png`, `App-Icon_57x57@2x.png`, `IconiPhone4.png`, ... and so on ...
+Now you get a (maybe) huge list of files and folders which you have to search for icon files. Common Icon names are: `icon@2x.png`, `Icon@2x.png`, `114.png`, `114x114.png`, `Icon-114.png`, `Icon.png` (for older apps), `Icon-57x57@2x.png`, `App-Icon_57x57@2x.png`, `IconiPhone4.png`, ... and so on ...
 
 Please list all file names you have found in you icon request.
 
