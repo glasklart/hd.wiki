@@ -94,7 +94,7 @@ next step.
 2. Enter the iTunes ID you acquired from Step 1 in the field provided.
 3. Press "Grab data!"
 
-Assuming the iTunes ID is valid, you'll see a page with a text field and (hopfully) a big image of the artwork. No worries if the image looks like the link is broken - sometimes iTunes provides only a .tif-image wich can't be shown by all browsers.
+Assuming the iTunes ID is valid, you'll see a page with a text field and (hopfully) a big image of the artwork. No worries if the image looks like the link is broken - sometimes iTunes provides only a .tif-image witch can't be shown by all browsers.
 
 Copy the entire contents of the text area - *as it is* - and paste it into the issue you've opened.
 
