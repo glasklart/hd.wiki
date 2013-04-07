@@ -103,6 +103,7 @@ Copy the entire contents of the text area *as it is* and paste it into the issue
 Once you've done that, there will be three lines that will not be filled out yet.
 
     iPhone Icon Name: ### THIS IS FOR GLASKLART MAINTAINERS DO NOT CHANGE THIS LINE ###
+<br/>
 
     Accepted Artwork:
     ### THIS IS FOR GLASKLART MAINTAINERS DO NOT MODIFY THIS LINE OR WRITE BELOW IT. CONTRIBUTIONS AND COMMENTS SHOULD BE IN A SEPARATE COMMENT. ###
