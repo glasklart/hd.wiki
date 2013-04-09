@@ -13,4 +13,4 @@ Whatever the case is you have to:
 **2.** Post a [Pull request](https://github.com/glasklart/hd/wiki/How-to-pull-request)
 
 ***
-It's strongly recommended that you first [manually add the icon](https://github.com/glasklart/hd/wiki/How-to-manually-add-icons) so you be 100% sure it's working with the new name
+It's strongly recommended that you first [manually add the icon](https://github.com/glasklart/hd/wiki/How-to-manually-add-icons) so you'll be 100% sure it's working with the new name
