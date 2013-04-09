@@ -2,7 +2,7 @@ There are two main reasons for a themed icon to stop showing as we want.
 
 **1.** There's a app update and the developers have change the icon, so the themed icon is no longer compatible
 
-**2.** The icon requested has a typo either on the icon name or the bundle id name
+**2.** The icon requested has a typo either on the bundle id or the icon name
 
 Whatever the case is you have to:
 
