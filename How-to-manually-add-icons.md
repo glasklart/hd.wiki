@@ -39,4 +39,4 @@ You should now have the icon successfully added, if not you can troubleshoot the
 **Note:** You can also use [iFile](http://cydia.saurik.com/package/eu.heinelt.ifile) (from Cydia) to accomplish this if you know your way around the filesystem.
 
 
-                                                       Created By @MagnaMike
+    Created By @MagnaMike
