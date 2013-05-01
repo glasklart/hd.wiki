@@ -18,7 +18,7 @@ we'll reopen it.
 If `Check For Existing Issues` doesn't find anything, use Github's [file finder](https://github.com/glasklart/hd/find/master), Type in the name of an app to see if it
 exists.
 
-If the icon exists, but you think there's a problem with the current icon, fill out a [New Icon Request](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#new-icon-request), add a **separate** comment to the issue you just created letting us know what you think the problem is.
+If the icon exists, but you think there's a problem with the current icon, leave a comment on the current issue letting us know what you think the problem is, we will re-open the issue to evaluate the solutions.
 
 If you have any additional information, such as how to fix the issue, we
 would be grateful if you'd supply that.
