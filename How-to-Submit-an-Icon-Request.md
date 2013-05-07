@@ -7,7 +7,7 @@ Before _all_ icon requests, do the following:
 
 Search for the app name in the [issue tracker](https://github.com/glasklart/hd/issues).
 
-![Search](https://f.cloud.github.com/assets/2236254/294629/ac40bc82-9401-11e2-9ba9-c30190144eed.png)
+![Search](https://f.cloud.github.com/assets/2236254/473695/e8c4936a-b754-11e2-8465-5142fb14e239.png)
 
 If it exists, add a comment describing what you think the problem is _to the
 existing issue._ If the issue is currently closed, don't worry; if necessary,
