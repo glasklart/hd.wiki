@@ -79,7 +79,7 @@ download [AppInfo](http://modmyi.com/cydia/package.php?id=37153) from Cydia.
 
 Open AppInfo and choose the app you're requesting an icon for.  Example:
 
-![AppInfo Image](https://dl.dropbox.com/s/x8a8epsv53443z3/appinfo-runkeeper-small.png)
+![AppInfo Example](https://f.cloud.github.com/assets/2068130/1154951/4cbfa84e-1f5d-11e3-933e-2eb96c3f809e.png)
 
 Locate the line that says `Item ID`.  That is the iTunes ID and it will be used in the
 next step.
