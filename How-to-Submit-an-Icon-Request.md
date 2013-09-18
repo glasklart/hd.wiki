@@ -131,8 +131,10 @@ to this:
 
 #### You're Done! ####
 
-Hit 'Submit new issue' and we'll verify your request as soon as possible. Thanks
-for helping to make Glasklart even more awesome!
+Finally hit 'Submit new issue' and we'll verify your request as soon as possible.
+(It should looks something like this [issue] (https://github.com/glasklart/hd/issues/1))
+
+Thanks for helping to make Glasklart even more awesome!
 
 #### Troubleshooting: Finding Unknown PNG Icon Names ####
 
