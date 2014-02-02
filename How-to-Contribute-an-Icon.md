@@ -19,10 +19,12 @@ in the future.
 Guidelines
 ---------------------------------------------------------------------
 
-In order to create a Glasklart icon you will need Photoshop as well as the template for iOS6 [here](http://glasklarthd.dreamnet.at/download/glasklarthd-template.zip) or for iOS7 [here](http://glasklarthd.dreamnet.at/download/Glasklart_iOS7_Icon_Template.zip).
+In order to create a Glasklart icon you will need Photoshop as well as the template for iOS7 [here](http://glasklarthd.dreamnet.at/download/Glasklart_iOS7_Icon_Template.zip).
 
 Follow [this guide](http://glasklarthd.dreamnet.at/how-to-make-an-icon) to get you
-started down the road to creating your very first Glasklart icon (for iOS6).
+started down the road to creating your very first Glasklart icon.
+
+The layers `+Shine Effect` and `+Settings Style` are normally not needed - but we decided to leave it in the template. Maybe the layers will become handy some time.
 
 Attaching Icons
 ---------------------------------------------------------------------
@@ -65,7 +67,7 @@ contribution.
 
 If you do it correctly you will see something like this:
 
-![Preview](http://preview.dreamnet.at?image=https://raw.github.com/glasklart/hd/3c4aaa828ac3df12618ced3ba1485fc1296aa0b3/Glasklart%20Icons/Bundles/com.apple.Maps/Icon-57@2x.png)
+![Preview](http://preview.dreamnet.at/?image=https://f.cloud.github.com/assets/3090247/2025432/6b60d962-887b-11e3-8f7e-a5ac4c20af64.png)
 
 Fulfilling Your Own Icon Requests
 ---------------------------------------------------------------------
