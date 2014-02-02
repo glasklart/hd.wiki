@@ -54,7 +54,7 @@ Do not enter anything like the following:
   * `URGENT!! YOU MUST DO THIS FOR ME OR I'LL DIE OF DYSENTERY!`
 
 **How do I find the exact name of my application?** Use the `Name` value
-from [Step 2](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#wiki-step-2-of-3-create-a-well-formed-request)
+from [Step 2](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#wiki-tracking-down-needed-information)
 
 ### Tracking Down Needed Information ###
 
