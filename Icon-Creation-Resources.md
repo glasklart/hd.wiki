@@ -1,7 +1,10 @@
 Templates
 ---------------------------------------------------------------------
+### Glasklart Icon Template (iOS7) ###
 
-### Glasklart Icon Template ###
+[Download the Icon Template for iOS7 (Version 1.0)](http://glasklarthd.dreamnet.at/download/Glasklart_iOS7_Icon_Template.zip)
+
+### Glasklart Icon Template (iOS6) ###
 
 [Download the Icon Template (Version 2.2).](http://glasklarthd.dreamnet.at/download/glasklarthd-template.zip)
 
