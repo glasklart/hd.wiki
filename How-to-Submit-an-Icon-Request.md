@@ -26,7 +26,7 @@ would be grateful if you'd supply that.
 ### Step 3: Fill Out A 'New Icon Request' ###
 
 If you still can't find the item, you are now able to fill out a typical
-[New Icon Request](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#new-icon-request). Only 1 icon request per issue.
+[New Icon Request](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#wiki-new-icon-request). Only 1 icon request per issue.
 __Issues with multiple icon requests will be closed.__
 
 ![10 Icon Requests](https://f.cloud.github.com/assets/2236254/320976/ad2f5bfa-9981-11e2-9143-55e3e2dfa563.png)
@@ -54,7 +54,7 @@ Do not enter anything like the following:
   * `URGENT!! YOU MUST DO THIS FOR ME OR I'LL DIE OF DYSENTERY!`
 
 **How do I find the exact name of my application?** Use the `Name` value
-from [Step 2](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#step-2-of-3-create-a-well-formed-request)
+from [Step 2](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#wiki-step-2-of-3-create-a-well-formed-request)
 
 ### Tracking Down Needed Information ###
 
@@ -84,7 +84,7 @@ Open AppInfo and choose the app you're requesting an icon for.  Example:
 Locate the line that says `Item ID`.  That is the iTunes ID and it will be used in the
 next step.
 
-[What do I do if the Item ID is blank?](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#troubleshooting-finding-blank-itunes-ids)
+[What do I do if the Item ID is blank?](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#wiki-troubleshooting-finding-blank-itunes-ids)
 
 #### Step 2 of 3: Create a Well-Formed Request ####
 
@@ -127,7 +127,7 @@ to this:
 
     Icon Names: Icon.png | Icon@2x.png | Icon-72.png | Icon-Small.png | Icon-Small@2x.png
 
-[What do I do if `IconFiles` is 'Unknown'?](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#troubleshooting-finding-unknown-png-icon-names)
+[What do I do if `IconFiles` is 'Unknown'?](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#wiki-troubleshooting-finding-unknown-png-icon-names)
 
 #### You're Done! ####
 
