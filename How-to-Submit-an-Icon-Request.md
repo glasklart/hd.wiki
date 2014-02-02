@@ -75,7 +75,7 @@ icon request looks like](https://github.com/glasklart/hd/issues/1297).
 The easiest way to find all of the metadata we need is to
 download [AppInfo](http://modmyi.com/cydia/package.php?id=37153) from Cydia.
 
-#### Step 1 of 3: Find the iTunes ID ####
+#### Step 1 of 2: Find the iTunes ID ####
 
 Open AppInfo and choose the app you're requesting an icon for.  Example:
 
@@ -86,7 +86,7 @@ next step.
 
 [What do I do if the Item ID is blank?](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#wiki-troubleshooting-finding-blank-itunes-ids)
 
-#### Step 2 of 3: Create a Well-Formed Request ####
+#### Step 2 of 2: Create a Well-Formed Request ####
 
 <img src="https://f.cloud.github.com/assets/2068130/344942/686a04c8-9e10-11e2-8b1f-d2b91048170c.png" width="320" align="right" />
 
@@ -100,73 +100,17 @@ Copy the entire contents of the text area *as it is* and paste it into the issue
 
 **It is VERY important that you paste it _at the very top_ of the icon request.**
 
-Once you've done that, there will be three lines that will not be filled out yet.
-
-    iPhone Icon Name: ### THIS IS FOR GLASKLART MAINTAINERS DO NOT CHANGE THIS LINE ###
-<br/>
+Once you've done that, there will be one line that will not be filled out yet.
 
     Accepted Artwork:
     ### THIS IS FOR GLASKLART MAINTAINERS DO NOT MODIFY THIS LINE OR WRITE BELOW IT. CONTRIBUTIONS AND COMMENTS SHOULD BE IN A SEPARATE COMMENT. ###
-
-and
-
-    Icon Names: ### PLEASE FILL THIS OUT ###
-
-You're now ready for the final step.
-
-#### Step 3 of 3: Find PNG Icon Names ####
-
-Go back to AppInfo to your app and locate the entry for `IconFiles`.
-
-Take this entire line and _exactly_ copy it onto the `Icon Names` line from
-**Step 2**. For RunKeeper, the line would go from this:
-
-    Icon Names: ### PLEASE FILL THIS OUT ###
-
-to this:
-
-    Icon Names: Icon.png | Icon@2x.png | Icon-72.png | Icon-Small.png | Icon-Small@2x.png
-
-[What do I do if `IconFiles` is 'Unknown'?](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#wiki-troubleshooting-finding-unknown-png-icon-names)
 
 #### You're Done! ####
 
 Finally hit 'Submit new issue' and we'll verify your request as soon as possible.
 (It should looks something like this [issue] (https://github.com/glasklart/hd/issues/1))
 
-Thanks for helping to make Glasklart even more awesome!
-
-#### Troubleshooting: Finding Unknown PNG Icon Names ####
-
-If AppInfo tells you that `IconFiles` is 'Unknown', scroll down to the bottom
-of that screen and tap 'Open in iFile'.
-
-Once iFile opens, in the list of files should be a folder with the name of
-your app (in the above example it would be `RunKeeper.app`). You'll want to
-tap on that folder.
-
-In the folder that opens, you'll see a long list of files.  You're looking for
-one called `Info.plist`. Tap on that.
-
-iFile will ask you what you want to open the file with. Choose 'Property List
-Viewer'.
-
-When Property List Viewer opens, scroll down until you find an entry called
-`CFBundleIconFile`. The value on the righthand side is what you will enter for
-the `PNG Icon Name` when creating your icon request.
-
-#### Troubleshooting: Finding PNG Icon Names "by Hand" ####
-
-If AppInfo dosen't show icon names and there is also no useful entry in the `Info.plist` you can try to find the icon names by hand.
-
-To do this, open AppInfo, tap on the app you want to request, scroll to the bottom and tap on 'Open in iFile'.
-
-Once iFile opens, in the list of files should be a folder with the name of
-your app (in the above example it would be `RunKeeper.app`). Tap on that folder.
-
-Now you get a (maybe) huge list of files and folders which you have to search for icon files. Common Icon names are: `icon@2x.png`, `Icon@2x.png`, `114.png`, `114x114.png`, `Icon-114.png`, `Icon.png` (for older apps), `Icon-57x57@2x.png`, `App-Icon_57x57@2x.png`, `IconiPhone4.png`, ... and so on ...
-
-Please list all file names you have found in you icon request.
+**Thanks for helping to make Glasklart even more awesome!**
 
 #### Troubleshooting: Finding Blank iTunes IDs ####
 
