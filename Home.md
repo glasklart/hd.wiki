@@ -13,9 +13,6 @@ customization.
 Either download from Cydia (search for 'Glasklart'), or [click
 here](https://github.com/glasklart/hd/tarball/master).
 
-***Glasklart is currently NOT compatible with iOS7.***
-**We are working on it.**
-
 
 ##Requests, Fulfillments, and Bugs##
 [How to Submit an Icon Request](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request)
