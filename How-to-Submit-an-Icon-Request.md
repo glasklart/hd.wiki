@@ -68,7 +68,7 @@ parse all of the issues and put them into a database, we need them to be consist
 formatted.  Thank you for your cooperation.
 
 Because it's quite complex, it may be easier if we show you what [a properly executed
-icon request looks like](https://github.com/glasklart/hd/issues/1297).
+icon request looks like](https://github.com/glasklart/hd/issues/1).
 
 #### Getting Started with AppInfo ####
 
