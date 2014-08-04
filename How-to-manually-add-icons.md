@@ -5,7 +5,7 @@ This [icon request](https://github.com/glasklart/hd/issues/4294) will be used as
 ---
 
 **Step 1:** Assuming you have saved the icon to your computer already, rename the saved icon with the name found under the `Bundle ID` heading of a icon request, using the following name pattern: `Bundle ID``@2x``.png`  
-![iPhone Icon Name](http://glasklarthd.dreamnet.at/iPhone_Icon_Name.png)  
+![iPhone Icon Name](http://glasklarthd.dreamnet.at/iPhone_Icon_Name1.png)  
 So for the reference icon request above the icon name will be `com.runtastic.iphone.me.lite@2x.png`.  
 
 -
