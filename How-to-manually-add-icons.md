@@ -1,6 +1,6 @@
 Can't wait for an update and want to add an icon to your device yourself? You've come to the right place! Follow the steps below and you'll be sporting a new icon on your springboard in no time.
 
-This [icon request](https://github.com/glasklart/hd/issues/1885) will be used as a reference for this guide.
+This [icon request](https://github.com/glasklart/hd/issues/4294) will be used as a reference for this guide.
 
 ---
 
