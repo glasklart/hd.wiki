@@ -9,8 +9,7 @@ This [icon request](https://github.com/glasklart/hd/issues/4294) will be used as
 
 For the reference icon request above the icon name will be `com.runtastic.iphone.me.lite@2x.png`.  
   
-![iPhone Icon Name](http://glasklarthd.dreamnet.at/iPhoneIcon_Name.png)
-
+![iPhone Icon Name](http://glasklarthd.dreamnet.at/iPhone_Icon_Name.png)
 -
 
 **Step 2:** Create a new folder, and rename it with the information under the `Bundle ID` heading. (In this case: com.disney.TempleRunOz)
