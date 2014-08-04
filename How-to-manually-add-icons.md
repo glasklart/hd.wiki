@@ -4,33 +4,21 @@ This [icon request](https://github.com/glasklart/hd/issues/4294) will be used as
 
 ---
 
-**Step 1:** Assuming you have saved the icon to your computer already, rename it with the name found under the `Bundle ID` heading of a icon request, using the following name pattern:  
-`Bundle ID``@2x``.png`
-
-For the reference icon request above the icon name will be `com.runtastic.iphone.me.lite@2x.png`.  
-  
-![iPhone Icon Name](http://glasklarthd.dreamnet.at/iPhone_Icon_Name.png)
--
-
-**Step 2:** Create a new folder, and rename it with the information under the `Bundle ID` heading. (In this case: com.disney.TempleRunOz)
-
-![Bundle ID](https://f.cloud.github.com/assets/2236254/277829/9994b5ca-90d2-11e2-8816-964facf2ee8c.png)
+**Step 1:** Assuming you have saved the icon to your computer already, rename the saved icon with the name found under the `Bundle ID` heading of a icon request, using the following name pattern: `Bundle ID``@2x``.png`  
+![iPhone Icon Name](http://glasklarthd.dreamnet.at/iPhone_Icon_Name.png)  
+So for the reference icon request above the icon name will be `com.runtastic.iphone.me.lite@2x.png`.  
 
 -
 
-**Step 3:** Place the icon inside the folder you just created.
+**Step 2:** Using a filesystem browser like [iFunBox](http://www.i-funbox.com/) or [DiskAid](http://www.digidna.net/diskaid) or via SSH, navigate to `/Library/Themes/Glasklart iOS7 Icons.theme/IconBundles/`
 
 -
 
-**Step 4:** Using a filesystem browser like [iFunBox](http://www.i-funbox.com/) or [DiskAid](http://www.digidna.net/diskaid) or via SSH, navigate to `/Library/Themes/Glasklart Icons.theme/Bundes/`
+**Step 3:** Copy or move the renamed icon to this location (`/Library/Themes/Glasklart iOS7 Icons.theme/IconBundles/`).
 
 -
 
-**Step 5:** Add the folder you created into this location (`/Library/Themes/Glasklart Icons.theme/Bundes/`).
-
--
-
-**Step 6:** On your iDevice, open WinterBoard, deselect and re-select `Glasklart Icons`, and respring.   
+**Step 6:** On your iDevice, open WinterBoard, deselect and re-select `Glasklart iOS7 Icons`, and respring.   
 
 ---
 
@@ -41,4 +29,4 @@ You should now have the icon successfully added, if not you can troubleshoot the
 **Note:** You can also use [iFile](http://cydia.saurik.com/package/eu.heinelt.ifile) (from Cydia) to accomplish this if you know your way around the filesystem.
 
 
-    Created By @MagnaMike
+    Created by @MagnaMike - Edited by @dreamnet
