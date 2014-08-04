@@ -9,7 +9,7 @@ This [icon request](https://github.com/glasklart/hd/issues/4294) will be used as
 
 For the reference icon request above the icon name will be `com.runtastic.iphone.me.lite@2x.png`.  
   
-![iPhone Icon Name](https://f.cloud.github.com/assets/2236254/277815/46e372da-90d2-11e2-9caf-e7d7be29dd76.png)
+![iPhone Icon Name](http://glasklarthd.dreamnet.at/iPhone_Icon_Name.png)
 
 -
 
