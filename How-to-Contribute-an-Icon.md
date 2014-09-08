@@ -43,7 +43,7 @@ Because we want to make Glasklart available for further iOS releases and we don'
 [Example 1](https://github.com/glasklart/hd/issues/4461#issuecomment-54759470)
 [Example 2](https://github.com/glasklart/hd/issues/4476#issuecomment-54858792)
 [Example 3](https://github.com/glasklart/hd/issues/4332#issuecomment-52440043)
-The source file represents the 78x78px area between the guidlines in the Glasklart .psd-file. If we have the source file, we can downsize it without quality loss, we also can use them for iPad. So if you have a source file, please drag and drop it in the issue, remove the ![......]( and the ) and you are done - and we are happy.
+The source file represents the 78x78px area between the guidlines in the Glasklart .psd-file. If we have the source file, we can downsize it without quality loss, we also can use them for iPad. So if you have a source file, please drag and drop it in the issue, remove the `![......](` and the `)` and you are done - and we are happy.
 
 Previewing Icons
 ---------------------------------------------------------------------
