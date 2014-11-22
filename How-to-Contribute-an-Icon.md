@@ -71,7 +71,7 @@ If you do it correctly you will see something like this:
 
 Icon Sources
 ---------------------------------------------------------------------
-Because we want to make Glasklart available for further iOS releases and we don't know what Apple changes, it would be nice if you can attach a 1024x1024px source file of the icon you made. The source file should be in png or svg format and it should only contain two colors - solid, opaque black and transparent (the black part will be white in the finished Glasklart icon). Here are some examples:  
+Because we want to make Glasklart available for further iOS releases and we don't know what Apple changes, it would be nice if you can attach a 1024x1024px source file of the icon you made. The source file should be in png or svg format and it should only contain two colors - `solid, opaque black` and `transparent` (the black part will be white in the finished Glasklart icon). Here are some examples:  
 [Example 1](https://github.com/glasklart/hd/issues/4461#issuecomment-54759470)  
 [Example 2](https://github.com/glasklart/hd/issues/4476#issuecomment-54858792)  
 [Example 3](https://github.com/glasklart/hd/issues/4332#issuecomment-52440043)  
