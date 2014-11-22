@@ -71,11 +71,12 @@ If you do it correctly you will see something like this:
 
 Icon Sources
 ---------------------------------------------------------------------
-Because we want to make Glasklart available for further iOS releases and we don't know what Apple changes, it would be nice if you can attach a 1024x1024px source file of the icon you made. The source file should be in png or svg format and it should only contain two colors - `solid, opaque black` and `transparent` (the black part will be white in the finished Glasklart icon). Here are some examples:  
+Because we want to make Glasklart available for future iOS releases and we don't know what Apple changes next, we need you to attach the 1024x1024px source file of the icon you made. The source file should be in png or svg format and it should only contain two colors - `solid, opaque black` and `transparent` (the black part will be white in the finished Glasklart icon). Here are some examples:  
 [Example 1](https://github.com/glasklart/hd/issues/4461#issuecomment-54759470)  
 [Example 2](https://github.com/glasklart/hd/issues/4476#issuecomment-54858792)  
 [Example 3](https://github.com/glasklart/hd/issues/4332#issuecomment-52440043)  
-The source file represents the 78x78px area between the guidlines in the Glasklart .psd-file. If we have the source file, we can downsize it without quality loss, we also can use them for iPad. So if you have a source file, please drag and drop it in the issue, remove the `![......](` and the `)` and you are done - and we are happy.
+The source file represents the 78x78px area between the guidelines in the Glasklart .psd file.
+Having the source file, allow us to downsize it without quality loss, we also can use them for iPad and iPhone 6 plus. So when you pos your icon contribution, please drag and drop the source in the issue, remove the `![......](` and the `)` and you are done - and we are happy.
 
 Fulfilling Your Own Icon Requests
 ---------------------------------------------------------------------
