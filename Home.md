@@ -4,7 +4,7 @@ Out-of-the-way transparent WinterBoard theme that lets you really
 showcase your wallpaper. Glasklart is swedish, it means "clear as
 glass".
 
-Now includes **6400+** icons which have been graciously crafted by
+Now includes **6500+** icons which have been graciously crafted by
 the community. Since Version 4.0.0 Glasklart is only compatible
 with iOS7+ and needs the Winterboard-Plugin "[IconBundles](http://cydia.saurik.com/package/com.codethemed.iconbundles/)" to work.
 
