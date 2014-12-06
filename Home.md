@@ -6,9 +6,9 @@ glass".
 
 Now includes **6500+** icons which have been graciously crafted by
 the community. Since Version 4.0.0 Glasklart is only compatible
-with iOS7+ and needs the Winterboard-Plugin "[IconBundles](http://cydia.saurik.com/package/com.codethemed.iconbundles/)" to work.
+with iOS7+ and needs the Winterboard-Plugin [`IconBundles`](http://cydia.saurik.com/package/com.codethemed.iconbundles/) to work.
 
-Since Version 4.9 we will also use the Cydia tweak ThemeLib from [Coolstar's Repo](http://repo.coolstar.org/). Please add the repo `http://coolstar.org/publicrepo/` to Cydia and install `ThemeLib`.
+Since Version 4.9 we will also use the Cydia tweak `ThemeLib` from [Coolstar's Repo](http://repo.coolstar.org/). Please add the repo `http://coolstar.org/publicrepo/` to Cydia and install `ThemeLib`.
 
 Either download from Cydia (search for 'Glasklart'), or [click
 here](https://github.com/glasklart/hd/tarball/master).
