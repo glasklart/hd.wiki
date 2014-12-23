@@ -1,13 +1,15 @@
 <img src="https://secure.gravatar.com/avatar/55f5957eaa80d310208770c0547f680b?s=420&d=https://a248.e.akamai.net/assets.github.com%2Fimages%2Fgravatars%2Fgravatar-org-420.png" width="220" height="220" align="right" />
 
-Out-of-the-way transparent WinterBoard theme that lets you really
-showcase your wallpaper. Glasklart is swedish, it means "clear as
-glass".
+Out-of-the-way transparent WinterBoard theme that lets  
+you really showcase your wallpaper. Glasklart is swedish,  
+it means "clear as glass".
 
-Now includes **6500+** icons which have been graciously crafted by
-the community.
+Now includes **6500+** icons which have been graciously  
+crafted by the community.
 
-Since the release of Version 4.9 Glasklart is compatible to iOS7 and iOS8. We are using the Winterboart-Plugin [`IconBundles`](https://github.com/nickfrey/IconBundles) (will be installed automatic when you install Glasklart via Cydia) by [@nickfrey](https://github.com/nickfrey) and the Winterboard-Plugin [`ThemeLib`](https://github.com/coolstar/themelib) by [@coolstar](https://github.com/coolstar). Please add the repo `http://coolstar.org/publicrepo/` to Cydia and install `ThemeLib`.
+Since the release of Version 4.9 Glasklart is compatible  
+to iOS7 and iOS8. We are using the Winterboart-Plugin  
+[`IconBundles`](https://github.com/nickfrey/IconBundles) (will be installed automatic when you install Glasklart via Cydia) by [@nickfrey](https://github.com/nickfrey) and the Winterboard-Plugin [`ThemeLib`](https://github.com/coolstar/themelib) by [@coolstar](https://github.com/coolstar). Please add the repo `http://coolstar.org/publicrepo/` to Cydia and install `ThemeLib`.
 
 Either download from Cydia (search for 'Glasklart'), or [click
 here](https://github.com/glasklart/hd/tarball/master).
