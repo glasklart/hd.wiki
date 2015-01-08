@@ -19,7 +19,7 @@ in the future.
 Guidelines
 ---------------------------------------------------------------------
 
-In order to create a Glasklart icon you will need Photoshop as well as the template for iOS7 [here](http://glasklarthd.dreamnet.at/download/Glasklart_iOS7_Icon_Template.zip).
+In order to create a Glasklart icon you will need Photoshop as well as the template for iOS7 [here](http://glasklarthd.dreamnet.at/download/Glasklart_iOS7_Icon_Template.zip) (also compatible with iOS8).
 
 Follow [this guide](http://glasklarthd.dreamnet.at/how-to-make-an-icon) to get you
 started down the road to creating your very first Glasklart icon.
