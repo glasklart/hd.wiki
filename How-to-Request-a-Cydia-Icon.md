@@ -9,7 +9,7 @@ If you want to make an issue for a Cydia app, you need to add this information t
      \#\#\# THIS IS FOR GLASKLART MAINTAINERS DO NOT MODIFY THIS LINE OR WRITE BELOW IT. CONTRIBUTIONS AND COMMENTS SHOULD BE IN A SEPARATE COMMENT. \#\#\#
 To find the needed information, you can use [AppInfo](http://cydia.saurik.com/package/com.mileskabal.appinfo/) from Cydia.
 
-Please provide the higest resolution artwork you can find, this will make it a lot easyer to make a nice Glasklart icon.
+Please provide the highest resolution artwork you can find, this will make it a lot easier to make a nice Glasklart icon.
 
 ### How to manually find out the right Bundle ID?
 Sometimes - we don't know why - AppInfo is showing the wrong Bundle ID. In this case, you have to find out the right Bundle ID "by hand".
