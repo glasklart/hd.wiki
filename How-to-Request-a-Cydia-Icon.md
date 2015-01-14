@@ -1,4 +1,4 @@
-If you make an issue for a Cydia app, you need to add this information:
+If you want to make an issue for a Cydia app, you need to add this information to the [neww issue](https://github.com/glasklart/hd/issues/new):
 
      **App Name:**
      **Bundle ID:**  
