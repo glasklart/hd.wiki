@@ -17,7 +17,7 @@
 * Close the smart object and save changes
 * The template icon should be updated, use Save for Web to export the icon (make sure to turn off the preview background layer, this is just to help you see what the icon looks like)
 
-[Download the Smart Object Icon Template (Version 1.0)](https://www.dropbox.com/s/xwpi147tvw3avfb/Glasklart_iOS7_Icon_Template_Smart.zip?dl=0)
+[Download the Smart Object Icon Template (Version 1.0)](http://glasklarthd.dreamnet.at/download/Glasklart_iOS7_Icon_Template_Smart.zip)
 
 ### Regular Icon Template
 [Download the Icon Template for iOS7 (Version 1.0)](http://glasklarthd.dreamnet.at/download/Glasklart_iOS7_Icon_Template.zip)
