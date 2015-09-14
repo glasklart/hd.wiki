@@ -4,7 +4,7 @@ Out-of-the-way transparent WinterBoard theme that lets
 you really showcase your wallpaper. Glasklart is swedish,  
 it means "clear as glass".
 
-Now includes **7800+** icons which have been graciously  
+Now includes **7900+** icons which have been graciously  
 crafted by the community.
 
 Since the release of Version 4.9.0 Glasklart is compatible  
