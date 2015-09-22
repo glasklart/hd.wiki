@@ -86,6 +86,20 @@ next step.
 
 [What do I do if the Item ID is blank?](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#wiki-troubleshooting-finding-blank-itunes-ids)
 
+####Finding the iTunes ID on the iTunes App Store (PC)####
+
+Open iTunes
+
+If your app is already on the "My Apps" tab right click on the app and click `Show in iTunes Store`
+
+If not find it with the App Store search bar
+
+Once the app's overview page is open right click over the app image and click `Copy Link`
+
+You should get something like this `https://itunes.apple.com/us/app/infinity-blade-iii/id610003290?mt=8`
+
+Now you have the iTunes ID, in this case `610003290` (notice is the number between `.../id` and `?mt=8`)
+
 #### Step 2 of 2: Create a Well-Formed Request ####
 
 <img src="https://f.cloud.github.com/assets/2068130/344942/686a04c8-9e10-11e2-8b1f-d2b91048170c.png" width="320" align="right" />
