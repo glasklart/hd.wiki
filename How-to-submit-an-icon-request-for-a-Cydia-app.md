@@ -12,7 +12,7 @@ To find the needed information, you can use [AppInfo](http://cydia.saurik.com/pa
 
 Open AppInfo and choose the app you're requesting an icon for.  Example:
 
-![img_3441](https://cloud.githubusercontent.com/assets/3090247/10035293/2844444e-615e-11e5-9191-417654b89f24.PNG)
+![img_3441 - copy](https://cloud.githubusercontent.com/assets/3090247/10035410/60b549c6-615f-11e5-9b38-736d20bf936d.PNG)
 
 Locate the line that says `Id`.  That is the Bundle ID and it will be used in the
 next step.
