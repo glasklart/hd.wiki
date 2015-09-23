@@ -77,15 +77,6 @@ download [AppInfo](http://modmyi.com/cydia/package.php?id=37153) from Cydia.
 
 #### Step 1 of 2: Find the iTunes ID ####
 
-Open AppInfo and choose the app you're requesting an icon for.  Example:
-
-![AppInfo Example](https://f.cloud.github.com/assets/2068130/1154951/4cbfa84e-1f5d-11e3-933e-2eb96c3f809e.png)
-
-Locate the line that says `Item ID`.  That is the iTunes ID and it will be used in the
-next step.
-
-[What do I do if the Item ID is blank?](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#wiki-troubleshooting-finding-blank-itunes-ids)
-
 ####Finding the iTunes ID on the iTunes App Store (PC)####
 
 Open iTunes
