@@ -10,6 +10,15 @@ If you want to make an issue for a Cydia app, you need to add this information t
      \#\#\# THIS IS FOR GLASKLART MAINTAINERS DO NOT MODIFY THIS LINE OR WRITE BELOW IT. CONTRIBUTIONS AND COMMENTS SHOULD BE IN A SEPARATE COMMENT. \#\#\#
 To find the needed information, you can use [AppInfo](http://cydia.saurik.com/package/com.mileskabal.appinfo/) from Cydia.
 
+Open AppInfo and choose the app you're requesting an icon for.  Example:
+
+![AppInfo Example](https://f.cloud.github.com/assets/2068130/1154951/4cbfa84e-1f5d-11e3-933e-2eb96c3f809e.png)
+
+Locate the line that says `Item ID`.  That is the iTunes ID and it will be used in the
+next step.
+
+[What do I do if the Item ID is blank?](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#wiki-troubleshooting-finding-blank-itunes-ids)
+
 Please provide the highest resolution artwork you can find, this will make it a lot easier to make a nice Glasklart icon.
 
 ### How to manually find out the right Bundle ID?
