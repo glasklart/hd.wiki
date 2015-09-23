@@ -12,12 +12,10 @@ To find the needed information, you can use [AppInfo](http://cydia.saurik.com/pa
 
 Open AppInfo and choose the app you're requesting an icon for.  Example:
 
-![AppInfo Example](https://f.cloud.github.com/assets/2068130/1154951/4cbfa84e-1f5d-11e3-933e-2eb96c3f809e.png)
+![img_3441](https://cloud.githubusercontent.com/assets/3090247/10035293/2844444e-615e-11e5-9191-417654b89f24.PNG)
 
-Locate the line that says `Item ID`.  That is the iTunes ID and it will be used in the
+Locate the line that says `Id`.  That is the Bundle ID and it will be used in the
 next step.
-
-[What do I do if the Item ID is blank?](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request#wiki-troubleshooting-finding-blank-itunes-ids)
 
 Please provide the highest resolution artwork you can find, this will make it a lot easier to make a nice Glasklart icon.
 
