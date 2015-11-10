@@ -2,12 +2,12 @@ Glasklart is a community effort, we can only continue being this successful with
 your help!
 
 Whether you are responding to an icon request made by someone else or submitting,
-one for yourself, icon fulfillments require two pieces of information:
+one for yourself, icon fulfillment require two pieces of information:
 
 * The icon itself which [follows our guidelines](https://github.com/glasklart/hd/wiki/How-to-Contribute-an-Icon#wiki-guidelines) that is [attached to the request](https://github.com/glasklart/hd/wiki/How-to-Contribute-an-Icon#wiki-attaching-icons)
 * A [preview of the icon](https://github.com/glasklart/hd/wiki/How-to-Contribute-an-Icon#wiki-previewing-icons)
 
-**If you wish to receive credit for your icon** and be listed on the [contributors](https://github.com/glasklart/hd/wiki/Contributors) page you *must* have a public email address attatched to your Github profile.   
+**If you wish to receive credit for your icon** and be listed on the [contributors](https://github.com/glasklart/hd/wiki/Contributors) page you *must* have a public email address attached to your Github profile.   
 
 **Only one icon should be attached per issue thread** This helps us keep things
 nice and organized.  If you submit more than one per thread, we'll still accept
@@ -76,7 +76,7 @@ Because we want to make Glasklart available for future iOS releases and we don't
 [Example 2](https://github.com/glasklart/hd/issues/4476#issuecomment-54858792)  
 [Example 3](https://github.com/glasklart/hd/issues/4332#issuecomment-52440043)  
 The source file represents the 78x78px area between the guidelines in the Glasklart .psd file.
-Having the source file, allow us to downsize it without quality loss, we also can use them for iPad and iPhone 6 plus. So when you pos your icon contribution, please drag and drop the source in the issue, remove the `![......](` and the `)` and you are done - and we are happy.
+Having the source file, allow us to downsize it without quality loss, we also can use them for iPad and iPhone 6 plus. So when you post your icon contribution, please drag and drop the source in the issue, remove the `![......](` and the `)` and you are done - and we are happy.
 
 Fulfilling Your Own Icon Requests
 ---------------------------------------------------------------------
