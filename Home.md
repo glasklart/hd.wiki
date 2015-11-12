@@ -17,7 +17,7 @@ here](https://github.com/glasklart/hd/tarball/master).
 ##Requests, Fulfillments, and Bugs##
 [How to Submit an Icon Request](https://github.com/glasklart/hd/wiki/How-to-Submit-an-Icon-Request)
 
-[How to Request a Cydia Icon](https://github.com/glasklart/hd/wiki/How-to-Request-a-Cydia-Icon)
+[How to Request a Cydia Icon](https://github.com/glasklart/hd/wiki/How-to-submit-an-icon-request-for-a-Cydia-app)
 
 [How to Contribute an Icon](https://github.com/glasklart/hd/wiki/How-to-Contribute-an-Icon)
 
