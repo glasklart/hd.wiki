@@ -25,3 +25,11 @@
 #Tutorials
 
 [Glasklart Icon Video Tutorial](http://www.youtube.com/watch?v=49rMynz3mtk) made by kyle1320
+
+#Glasklart Icon Conversion Table
+||Icon Size|Icon Area (centered)|Icon Radius|
+|---|---|---|---|
+|@2x|120x120px|78x78px|21.09px|
+|iPad|152x152px|100x100px|26.72px|
+|iPadPro|167x167px|109x109px|29.36px|
+|@3x|180x180px|118x118px|31.64px|
