@@ -1,5 +1,5 @@
 # Templates
-## iOS 7 Glasklart Icon Templates
+## Glasklart Icon Templates
 ### Smart Object Template
 **Notes:**
 * Confirmed to work on Photoshop CS6 and CC
