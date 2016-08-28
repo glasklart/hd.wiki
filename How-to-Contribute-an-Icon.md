@@ -19,12 +19,12 @@ in the future.
 Guidelines
 ---------------------------------------------------------------------
 
-In order to create a Glasklart icon you will need Photoshop as well as the template for iOS7 [here](http://glasklarthd.dreamnet.at/download/Glasklart_iOS7_Icon_Template.zip) (also compatible with iOS8).
+In order to create a Glasklart icon you will need Photoshop as well as the [Glasklart Icon Template v5](https://github.com/glasklart/hd/files/441275/Glasklart_Icon_Template_v5.zip).
 
 Follow [this guide](http://glasklarthd.dreamnet.at/how-to-make-an-icon) to get you
 started down the road to creating your very first Glasklart icon.
 
-The layers `+Shine Effect` and `+Settings Style` are normally not needed - but we decided to leave it in the template. Maybe the layers will become handy some time.
+Don't worry about the baseplate - it will be automatically added at the device.
 
 Attaching Icons
 ---------------------------------------------------------------------
