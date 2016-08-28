@@ -19,7 +19,7 @@ in the future.
 Guidelines
 ---------------------------------------------------------------------
 
-In order to create a Glasklart icon you will need Photoshop as well as the [Glasklart Icon Template v5](https://github.com/glasklart/hd/files/441275/Glasklart_Icon_Template_v5.zip).
+In order to create a Glasklart icon you will need Photoshop as well as the [Glasklart Icon Template v5.01](https://github.com/glasklart/hd/files/441343/Glasklart_Icon_Template_v5.01.zip).
 
 Follow [this guide](http://glasklarthd.dreamnet.at/how-to-make-an-icon) to get you
 started down the road to creating your very first Glasklart icon.
