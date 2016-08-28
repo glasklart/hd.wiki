@@ -1,5 +1,9 @@
 # Templates
 ## Glasklart Icon Templates
+
+There are two versions of the icon template, a regular version and a "smart" version.
+Both of them are in this zip: [Glasklart_Icon_Template_v5.zip](https://github.com/glasklart/hd/files/441275/Glasklart_Icon_Template_v5.zip)
+
 ### Smart Object Template
 **Notes:**
 * Confirmed to work on Photoshop CS6 and CC
@@ -7,7 +11,7 @@
 * More flexibility for editing
 
 **Instructions:**
-* Open up `Glasklart_iOS7_Icon_Template_Smart.psd`, do not use other files but they are embedded in the .psd so do not delete them
+* Open up `Glasklart_Icon_Template_v5_Smart.psd`, do not use other files but they are embedded in the .psd so do not delete them
 * Double click the thumbnail of the `Icon - Smart Object` Layer to open the smart object
 ![1](https://cloud.githubusercontent.com/assets/2236254/6587132/c9bf717e-c756-11e4-8152-1a239416bb39.PNG)
 * Using the `Icon` Layer (or any additional new layer) to place your 1024px by 1024px icon
@@ -17,19 +21,14 @@
 * Close the smart object and save changes
 * The template icon should be updated, use Save for Web to export the icon (make sure to turn off the preview background layer, this is just to help you see what the icon looks like)
 
-[Download the Smart Object Icon Template (Version 1.0)](http://glasklarthd.dreamnet.at/download/Glasklart_iOS7_Icon_Template_Smart.zip)
-
-### Regular Icon Template
-[Download the Icon Template for iOS7 (Version 1.0)](http://glasklarthd.dreamnet.at/download/Glasklart_iOS7_Icon_Template.zip)
-
 #Tutorials
 
 [Glasklart Icon Video Tutorial](http://www.youtube.com/watch?v=49rMynz3mtk) made by kyle1320
 
-#Glasklart Icon Conversion Table
-||Icon Size|Icon Area (centered)|Icon Radius|
+#Glasklart Icon Table
+||Icon Size|Icon Area (centered)|
 |---|---|---|---|
-|@2x|120x120px|78x78px|21.09px|
-|iPad|152x152px|100x100px|26.72px|
-|iPadPro|167x167px|109x109px|29.36px|
-|@3x|180x180px|118x118px|31.64px|
+|@2x|120x120px|78x78px|
+|iPad|152x152px|100x100px|
+|iPadPro|167x167px|109x109px|
+|@3x|180x180px|118x118px|
