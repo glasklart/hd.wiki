@@ -11,7 +11,7 @@ Both of them are in this zip: [Glasklart_Icon_Template_v5.02.zip](https://github
 * More flexibility for editing
 
 **Instructions:**
-* Open up `Glasklart_Icon_Template_v5_Smart.psd`, do not use other files but they are embedded in the .psd so do not delete them
+* Open up `Glasklart_Icon_Template_v5.02_Smart.psd`, do not use other files but they are embedded in the .psd so do not delete them
 * Double click the thumbnail of the `Icon - Smart Object` Layer to open the smart object
 ![1](https://cloud.githubusercontent.com/assets/2236254/6587132/c9bf717e-c756-11e4-8152-1a239416bb39.PNG)
 * Using the `Icon` Layer (or any additional new layer) to place your 1024px by 1024px icon
