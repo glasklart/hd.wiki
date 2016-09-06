@@ -2,7 +2,7 @@
 ## Glasklart Icon Templates
 
 There are two versions of the icon template, a regular version and a "smart" version.
-Both of them are in this zip: [Glasklart_Icon_Template_v5.02.zip](https://github.com/glasklart/hd/files/450186/Glasklart_Icon_Template_v5.02.zip)
+Both of them are in this zip: [Glasklart_Icon_Template_v5.02.zip](https://github.com/glasklart/hd/files/457354/Glasklart_Icon_Template_v5.02.zip)
 
 ### Smart Object Template
 **Notes:**
