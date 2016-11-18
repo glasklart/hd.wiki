@@ -67,7 +67,7 @@ contribution.
 
 If you do it correctly you will see something like this:
 
-![Preview](http://preview.dreamnet.at/?image=https://f.cloud.github.com/assets/3090247/2025432/6b60d962-887b-11e3-8f7e-a5ac4c20af64.png)
+![Preview](http://preview.dreamnet.at?image=https://cloud.githubusercontent.com/assets/2068130/20443259/6d673ce6-adcc-11e6-9e32-a69e670f9fd0.png)
 
 Icon Sources
 ---------------------------------------------------------------------
