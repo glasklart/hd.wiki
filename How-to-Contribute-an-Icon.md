@@ -51,12 +51,12 @@ to see it as it would be if it was being used in the Glasklart theme.
 After attaching your contribution in the step above, you will see a URL
 that looks similar to:
 
-    https://f.cloud.github.com/assets/2156037/164687/960c3096-78d5-11e2-9c05-8ed4c5c4dbbf.png
+    https://cloud.githubusercontent.com/assets/2068130/20443259/6d673ce6-adcc-11e6-9e32-a69e670f9fd0.png
 
 In order to create a preview for that file, you'll need to add the following
 line to your comment:
 
-    ![](http://preview.dreamnet.at/?image=https://f.cloud.github.com/assets/2156037/164687/960c3096-78d5-11e2-9c05-8ed4c5c4dbbf.png)
+    ![](http://preview.dreamnet.at/?image=https://cloud.githubusercontent.com/assets/2068130/20443259/6d673ce6-adcc-11e6-9e32-a69e670f9fd0.png)
 
 Notice the first part will not change for any preview you create:
 
