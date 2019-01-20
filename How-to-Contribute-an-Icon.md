@@ -56,18 +56,18 @@ that looks similar to:
 In order to create a preview for that file, you'll need to add the following
 line to your comment:
 
-    ![](http://preview.dreamnet.at?image=https://cloud.githubusercontent.com/assets/2068130/20443259/6d673ce6-adcc-11e6-9e32-a69e670f9fd0.png)
+    ![](https://preview.dreamnet.at?image=https://cloud.githubusercontent.com/assets/2068130/20443259/6d673ce6-adcc-11e6-9e32-a69e670f9fd0.png)
 
 Notice the first part will not change for any preview you create:
 
-    ![](http://preview.dreamnet.at?image=
+    ![](https://preview.dreamnet.at?image=
     
 The part after the equal sign is the URL that was created when you attached your
 contribution.
 
 If you do it correctly you will see something like this:
 
-![Preview](http://preview.dreamnet.at?image=https://cloud.githubusercontent.com/assets/2068130/20443259/6d673ce6-adcc-11e6-9e32-a69e670f9fd0.png)
+![Preview](https://preview.dreamnet.at?image=https://cloud.githubusercontent.com/assets/2068130/20443259/6d673ce6-adcc-11e6-9e32-a69e670f9fd0.png)
 
 Icon Sources
 ---------------------------------------------------------------------
