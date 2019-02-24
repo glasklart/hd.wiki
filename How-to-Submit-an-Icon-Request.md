@@ -95,7 +95,7 @@ Now you have the iTunes ID, in this case `610003290` (notice is the number betwe
 
 <img src="https://f.cloud.github.com/assets/2068130/344942/686a04c8-9e10-11e2-8b1f-d2b91048170c.png" width="320" align="right" />
 
-1. Open [this page](http://getart.dreamnet.at) in a new tab.
+1. Open [this page](https://getart.dreamnet.at) in a new tab.
 2. Enter the iTunes ID you acquired from Step 1 in the field provided.
 3. Press "Grab data!"
 
