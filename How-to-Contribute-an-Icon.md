@@ -19,9 +19,9 @@ in the future.
 Guidelines
 ---------------------------------------------------------------------
 
-In order to create a Glasklart icon you will need Photoshop as well as the [Glasklart Icon Template v5.02](https://github.com/glasklart/hd/files/457354/Glasklart_Icon_Template_v5.02.zip).
+In order to create a Glasklart icon, you will need Photoshop as well as the [Glasklart Icon Template v5.02](https://github.com/glasklart/hd/files/457354/Glasklart_Icon_Template_v5.02.zip).
 
-Follow [this guide](http://glasklarthd.dreamnet.at/how-to-make-an-icon) to get you
+Follow [this guide](https://github.com/glasklart/hd/wiki/Create-an-Icon/_edit) to get you
 started down the road to creating your very first Glasklart icon.
 
 Don't worry about the baseplate - it will be automatically added at the device.
@@ -31,13 +31,13 @@ Attaching Icons
 Attach the icon to the issue by dragging and dropping the icon
 file directly into the issue.
 
-Alternatively you can click the 'choose an image' link and select it from your
+Alternatively, you can click the 'choose an image' link and select it from your
 hard drive.
 
 ![](https://f.cloud.github.com/assets/21/678/248aac6a-40a2-11e2-9a76-fd59ded28bbe.gif)
 
 Look at the comment on [this issue](https://github.com/glasklart/hd/issues/1676)
-for a proper example of a well done icon fulfillment.
+for a proper example of a well-done icon fulfillment.
 
 Previewing Icons
 ---------------------------------------------------------------------
