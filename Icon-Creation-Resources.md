@@ -21,14 +21,13 @@ Both of them are in this zip: [Glasklart_Icon_Template_v5.02.zip](https://github
 * Close the smart object and save changes
 * The template icon should be updated, use Save for Web to export the icon (make sure to turn off the preview background layer, this is just to help you see what the icon looks like)
 
-#Tutorials
-
+## Tutorials
 [Glasklart Icon Video Tutorial](http://www.youtube.com/watch?v=49rMynz3mtk) made by kyle1320
 
-#Glasklart Icon Table
-||Icon Size|Icon Area (centered)|
-|---|---|---|---|
-|@2x|120x120px|78x78px|
-|iPad|152x152px|100x100px|
-|iPadPro|167x167px|109x109px|
-|@3x|180x180px|118x118px|
+## Glasklart Icon Table
+&nbsp; | Icon Size | Icon Area (centered)
+--- | --- | ---
+@2x | 120x120px |78x78px
+iPad | 152x152px | 100x100px
+iPadPro | 167x167px | 109x109px
+@3x | 180x180px | 118x118px
