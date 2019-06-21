@@ -2,10 +2,11 @@ Glasklart is a community effort, we can only continue being this successful with
 your help!
 
 Whether you are responding to an icon request made by someone else or submitting,
-one for yourself, icon fulfillment require two pieces of information:
+one for yourself, icon fulfillment require tree pieces of information:
 
-* The icon itself which [follows our guidelines](https://github.com/glasklart/hd/wiki/How-to-Contribute-an-Icon#wiki-guidelines) that is [attached to the request](https://github.com/glasklart/hd/wiki/How-to-Contribute-an-Icon#wiki-attaching-icons)
-* A [preview of the icon](https://github.com/glasklart/hd/wiki/How-to-Contribute-an-Icon#wiki-previewing-icons)
+* A [preview of the icon](https://github.com/glasklart/hd/wiki/How-to-Contribute-an-Icon#wiki-previewing-icons).
+* The icon itself which [follows our guidelines](https://github.com/glasklart/hd/wiki/How-to-Contribute-an-Icon#wiki-guidelines) that is [attached to the request](https://github.com/glasklart/hd/wiki/How-to-Contribute-an-Icon#wiki-attaching-icons).
+* The icon [source file](https://github.com/glasklart/hd/wiki/How-to-Contribute-an-Icon#icon-sources).
 
 **If you wish to receive credit for your icon** and be listed on the [contributors](https://github.com/glasklart/hd/graphs/contributors) page you *must* have a public email address attached to your Github profile.   
 
