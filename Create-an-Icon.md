@@ -44,7 +44,7 @@ Now it's all done and we can open up the Glasklart icon template and paste the n
 
 ![guide05_small](https://user-images.githubusercontent.com/3090247/55740581-ff31fd00-59f0-11e9-8616-ac23e67df28c.png)
 ## Step 6:
-All we have to do now is the last step - we copy the layer style from an example icon layer and inserting it in our the new layer - and our new Glasklart icon for iOS7 is done!!!
+All we have to do now is the last step - we copy the layer style from an example icon layer and inserting it in our the new layer - and our new Glasklart icon is done!!!
 
 ![guide06_small](https://user-images.githubusercontent.com/3090247/55740585-01945700-59f1-11e9-970f-9a2a7fd2e90a.png)
 ## Finish!
