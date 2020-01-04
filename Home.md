@@ -6,10 +6,10 @@ it means "clear as glass".
 
 Now includes **9.400+ high resolution** icons which have been graciously crafted by the community.
 
-Glasklart is compatible to iOS7, iOS8 and iOS9. Since version 4.24.0 Glasklart uses **[Anemone](https://twitter.com/anemone_ios)**. **Anemone** conflicts with Winterboard, so this means that Winterboard will be uninstalled if you install Glasklart 5.0 and up.
+Glasklart works with iOS7+. Since version 4.24.0 Glasklart uses **[Anemone](https://twitter.com/anemone_ios)**, but should also work with **[SnowBoard](https://sparkdev.me/package/com.spark.snowboard)**.
 
-Glasklart can be either downloaded from Cydia (search for 'Glasklart'), or you can [click
-here](https://github.com/glasklart/hd/tarball/master).
+To download the latest version of Glasklart, please add `https://repo.dreamnet.at` to Cydia or Sileo and search for ... guess what! ... `"Glasklart"`. After installation, you can select the parts you want to theme in your favorite theming app. To download from Github and manually install Glasklart, [click
+here](https://github.com/glasklart/hd/tarball/master) (the `"Glasklart ... .theme"` folders must be copied to `/Library/Themes/`).
 
 
 ## Requests, Fulfillments, and Bugs
