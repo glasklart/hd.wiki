@@ -11,7 +11,7 @@ Glasklart works with iOS7+. Since version 4.24.0 Glasklart uses **[Anemone](http
 To download the latest version of Glasklart, please add `https://repo.dreamnet.at` to Cydia or Sileo and search for ... guess what! ... `Glasklart`. After installation, you can select the parts you want to theme in your favorite theming app. 
 
 To download from Github and manually install, [click
-here](https://github.com/glasklart/hd/tarball/master) (the `"Glasklart ... .theme"` folders must be copied to /Library/Themes/).
+here](https://github.com/glasklart/hd/tarball/master). The `"Glasklart ... .theme"` folders must be copied to `/Library/Themes/`.
 
 
 ## Requests, Fulfillments, and Bugs
