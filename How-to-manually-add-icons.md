@@ -9,9 +9,11 @@ Assuming you have saved the Glasklart icon to your computer already, rename the 
 `Bundle ID` heading of a icon request, using the following name pattern: `Bundle ID``-large``.png`.  
  
 ![iPhone Icon Name](https://cloud.githubusercontent.com/assets/2068130/3802138/8ad98608-1c0b-11e4-957f-2edf9a20f943.png)  
-So for the reference icon request above the icon name will be **`com.runtastic.iphone.me.lite-large.png`**.  
+So for the reference icon request above the icon name will be
+**`com.runtastic.iphone.me.lite-large.png`**.  
 
-Another example: For issue [#4296](https://github.com/glasklart/hd/issues/4296) the right icon name will be **`com.weheartit-large.png`**.
+Another example: For issue [#4296](https://github.com/glasklart/hd/issues/4296) the right icon name will be
+**`com.weheartit-large.png`**.
 
 ## Step 2:
 Using a filesystem browser like [iFunBox](http://www.i-funbox.com/) or [DiskAid](http://www.digidna.net/diskaid) or via SSH, navigate to `/Library/Themes/Glasklart iOS7 Icons.theme/IconBundles/`
