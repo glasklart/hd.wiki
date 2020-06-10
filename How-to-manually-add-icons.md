@@ -16,13 +16,13 @@ Another example: For issue [#4296](https://github.com/glasklart/hd/issues/4296) 
 **`com.weheartit-large.png`**.
 
 ## Step 2:
-Using a filesystem browser like [iFunBox](http://www.i-funbox.com/) or [DiskAid](http://www.digidna.net/diskaid) or via SSH, navigate to `/Library/Themes/Glasklart iOS7 Icons.theme/IconBundles/`
+Using a filesystem browser like [iFunBox](http://www.i-funbox.com/) or [DiskAid](http://www.digidna.net/diskaid) or via SSH, navigate to `/Library/Themes/Glasklart Icons.theme/IconBundles/`
 
 ## Step 3:
-Copy or move the renamed icon to this location (`/Library/Themes/Glasklart iOS7 Icons.theme/IconBundles/`).
+Copy or move the renamed icon to this location (`/Library/Themes/Glasklart Icons.theme/IconBundles/`).
 
 ## Step 4:
-On your iDevice, open WinterBoard, deselect and re-select `Glasklart iOS7 Icons`, and respring.   
+On your iDevice, open WinterBoard, deselect and re-select `Glasklart Icons`, and respring.   
 
 ---
 
